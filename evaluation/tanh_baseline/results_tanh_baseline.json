@@ -1,0 +1,39 @@
+{
+  "model_name": "tanh_baseline",
+  "rmse": 0.04248161258205771,
+  "mae": 0.028981114689076735,
+  "rmse_otm": 0.01216783410847457,
+  "rmse_atm": 0.022031132907292538,
+  "rmse_itm": 0.058007032665863156,
+  "mae_otm": 0.008533211372851589,
+  "mae_atm": 0.021886136500597658,
+  "mae_itm": 0.04823787800629848,
+  "rmse_by_time": {
+    "0.0": 0.04248161258205771,
+    "0.25": 0.02702964070554203,
+    "0.5": 0.02173661134362677,
+    "0.75": 0.027720683494995346
+  },
+  "config": {
+    "K": 20,
+    "T": 1.0,
+    "r": 0.05,
+    "sigma": 0.25,
+    "N_data": 3000,
+    "min_S": 1,
+    "max_S": 40,
+    "bias": 0,
+    "noise_variance": 0,
+    "epochs": 8000,
+    "lr": 0.001,
+    "log_interval": 200,
+    "lambda_data": 1.0,
+    "lambda_pde": 1.0,
+    "lambda_tc": 1.0,
+    "network": "tanh",
+    "N_colloc": 1000,
+    "N_tc": 500,
+    "model_name": "tanh_baseline",
+    "model_path": "models/tanh_baseline.pth"
+  }
+}

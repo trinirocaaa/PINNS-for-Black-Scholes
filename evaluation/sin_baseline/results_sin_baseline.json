@@ -1,0 +1,39 @@
+{
+  "model_name": "sin_baseline",
+  "rmse": 0.02692826817729107,
+  "mae": 0.0134308642391019,
+  "rmse_otm": 0.0079852637459916,
+  "rmse_atm": 0.0021369104445824565,
+  "rmse_itm": 0.03671474598699109,
+  "mae_otm": 0.005084933835469228,
+  "mae_atm": 0.0017236889665664364,
+  "mae_itm": 0.02129062393961034,
+  "rmse_by_time": {
+    "0.0": 0.02692826817729107,
+    "0.25": 0.010103717164361613,
+    "0.5": 0.014924225684235999,
+    "0.75": 0.013425751892614995
+  },
+  "config": {
+    "K": 20,
+    "T": 1.0,
+    "r": 0.05,
+    "sigma": 0.25,
+    "N_data": 3000,
+    "min_S": 1,
+    "max_S": 40,
+    "bias": 0,
+    "noise_variance": 0,
+    "epochs": 8000,
+    "lr": 0.001,
+    "log_interval": 200,
+    "lambda_data": 1.0,
+    "lambda_pde": 1.0,
+    "lambda_tc": 1.0,
+    "network": "sin",
+    "N_colloc": 1000,
+    "N_tc": 500,
+    "model_name": "sin_baseline",
+    "model_path": "models/sin_baseline.pth"
+  }
+}

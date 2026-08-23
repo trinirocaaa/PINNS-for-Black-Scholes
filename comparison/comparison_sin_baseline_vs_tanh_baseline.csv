@@ -1,0 +1,9 @@
+Metric,sin_baseline,tanh_baseline,Winner
+RMSE,0.026928,0.042482,sin_baseline
+MAE,0.013431,0.028981,sin_baseline
+RMSE OTM,0.007985,0.012168,sin_baseline
+RMSE ATM,0.002137,0.022031,sin_baseline
+RMSE ITM,0.036715,0.058007,sin_baseline
+MAE OTM,0.005085,0.008533,sin_baseline
+MAE ATM,0.001724,0.021886,sin_baseline
+MAE ITM,0.021291,0.048238,sin_baseline
